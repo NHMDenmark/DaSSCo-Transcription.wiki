@@ -1,6 +1,5 @@
-# The Danish Dung Beetle Fauna
+### The Danish Dung Beetle Fauna
 
-### About the project
 
 This is a NHMD transcription project that consists of 7260 dung beetle specimens imaged through the DaSSCo pinned insects imaging workflow.
 

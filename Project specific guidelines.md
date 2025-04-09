@@ -1,7 +1,8 @@
-# The Danish Dung Beetle Fauna
+
+### The Danish Dung Beetle Fauna
 
 
-### Project specific guidelines
+Below is a list of transcription guidelines specific to this project. The guidelines cover solutions to issues that are discovered by users during transcription. The list continues to be updated.
 
 
 #### Multiple specimen objects (MSO):
