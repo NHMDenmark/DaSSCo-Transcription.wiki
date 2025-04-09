@@ -1,7 +1,11 @@
 **Content of the wiki**
 
 * [[Home]]
-+ NHMD Projects
-	+  [The Danish Dung Beetle Fauna]()
-		+  	About the project
-		+  Project specific guidelines
++ The Danish Dung Beetle Fauna
+	+  	About the project
+	+ 	Project specific guidelines
+		+ Multiple specimen objects (MSO)
+		+ Updates to the locality list
+		+ Non-localities
+		+ Tricky tiny labels
+		+ Century missing, 1800 or 1900
