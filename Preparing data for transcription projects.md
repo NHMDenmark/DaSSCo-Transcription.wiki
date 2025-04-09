@@ -25,7 +25,7 @@ You need to prepare a project file for the platform with the imageURLs for all t
 1.	Create a spreadsheet with two columns with the following column headers; "specimen_id" and "images".
 
 	![](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/example_project_file_empty.png?raw=true)
-
+	
 1.	Do a query in Specify with Collection Object as base table:<br> 
  	a.	Query for Catalog Number and CollectionObjectAttachments - Attachment - (formatted).<br> 
 	b.	Click “Choose formatter” and choose "Attachment_mediaURL".<br>
