@@ -1,7 +1,7 @@
 **Content of the wiki**
 
 * [[Home]]
-* Preparing data for transcription projects
+* [Preparing data for transcription projects](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects)
 * Projects
 	+ The Danish Dung Beetle Fauna
 		+  [About the project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/About-the-project)
