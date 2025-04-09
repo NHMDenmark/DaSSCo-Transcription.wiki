@@ -6,7 +6,7 @@ If you have any questions, please contact transcription@dassco.dk.
 ### Protocol for transcription projects: 
 
 
-####Prepare images
+#### Prepare images
 
 Images of specimens/specimen labels should be of high enough quality so that the text on the labels is readable.
 
@@ -15,7 +15,7 @@ Images might need to be downsampled. If they are too big, the load speed on the 
 Images should be accessible through an URL. This is currently achieved by importing them to the Specify Web Asset Server.
 
 
-####Prepare project file with imageURLs
+#### Prepare project file with imageURLs
 
 You need to prepare a project file for the platform with the imageURLs for all the specimen images. Follow the guide below:
 
@@ -39,7 +39,7 @@ You need to prepare a project file for the platform with the imageURLs for all t
 
 1.	The platform only accepts project files as csv files so save the spreadsheet as a csv.
 
-####Prepare project fields
+#### Prepare project fields
 
 You need to choose what type of data you want transcribed from the images, i.e. which fields should be assigned to the project. Examples of fields are:
 
@@ -54,7 +54,7 @@ The fields in the platform are very customisable, and thus it will be easy to ad
 If you want users to choose between specific values for a specific field (e.g. a list of localities or names), please prepare a list in advance.
 
 
-####Prepare project metadata
+#### Prepare project metadata
 
 The project will be represented on the platform by:
 
