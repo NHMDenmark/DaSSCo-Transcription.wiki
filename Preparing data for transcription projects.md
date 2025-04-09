@@ -2,9 +2,11 @@
 If you want to use the transcription platform for one of your digitisation projects, please see the protocol below for how to prepare data for a project.
 
 If you have any questions, please contact transcription@dassco.dk.
-
+<br>
+<br>
 ### Protocol for transcription projects: 
 
+<br>
 
 #### Prepare images
 
@@ -14,6 +16,7 @@ Images might need to be downsampled. If they are too big, the load speed on the 
 
 Images should be accessible through an URL. This is currently achieved by importing them to the Specify Web Asset Server.
 
+<br>
 
 #### Prepare project file with imageURLs
 
@@ -39,6 +42,8 @@ You need to prepare a project file for the platform with the imageURLs for all t
 
 1.	The platform only accepts project files as csv files so save the spreadsheet as a csv.
 
+<br>
+
 #### Prepare project fields
 
 You need to choose what type of data you want transcribed from the images, i.e. which fields should be assigned to the project. Examples of fields are:
@@ -52,6 +57,8 @@ You need to choose what type of data you want transcribed from the images, i.e. 
 The fields in the platform are very customisable, and thus it will be easy to add or edit fields to suit the needs of your specific project.
 
 If you want users to choose between specific values for a specific field (e.g. a list of localities or names), please prepare a list in advance.
+
+<br>
 
 
 #### Prepare project metadata
