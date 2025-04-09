@@ -2,7 +2,7 @@
 
 * [[Home]]
 + The Danish Dung Beetle Fauna
-	+  	About the project
+	+  [About the project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/About-the-project)
 	+ 	Project specific guidelines
 		+ Multiple specimen objects (MSO)
 		+ Updates to the locality list
