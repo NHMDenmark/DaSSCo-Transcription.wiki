@@ -1,0 +1,69 @@
+
+If you want to use the transcription platform for one of your digitisation projects, please see the protocol below for how to prepare data for a project.
+
+If you have any questions, please contact transcription@dassco.dk.
+
+### Protocol for transcription projects: 
+
+
+####Prepare images
+
+Images of specimens/specimen labels should be of high enough quality so that the text on the labels is readable.
+
+Images might need to be downsampled. If they are too big, the load speed on the platform becomes slow.
+
+Images should be accessible through an URL. This is currently achieved by importing them to the Specify Web Asset Server.
+
+
+####Prepare project file with imageURLs
+
+You need to prepare a project file for the platform with the imageURLs for all the specimen images. Follow the guide below:
+
+1.	Create a spreadsheet with two columns with the following column headers; "specimen_id" and "images".
+
+	![](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/example_project_file_empty.png?raw=true)
+
+1.	Do a query in Specify with Collection Object as base table:<br> 
+ 	a.	Query for Catalog Number and CollectionObjectAttachments - Attachment - (formatted).<br> 
+	b.	Click “Choose formatter” and choose "Attachment_mediaURL".<br>
+	c.	Add whatever other fields to the query that you need in order to only get the specific records that are relevant for your project.<br>
+	d.	Execute the query and export the result.
+
+	![](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/example_Specify_query.png?raw=true)
+
+	![](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/example_query_result.png?raw=true)
+
+1.	Copy-paste the catalog numbers and the imageURLs from the Specify query export file to the spreadsheet with the two columns. Catalog numbers should be copied to the "specimen_id" column and the imageURLs should be copied to the "images" column.
+
+	![](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/example_project_file.png?raw=true)
+
+1.	The platform only accepts project files as csv files so save the spreadsheet as a csv.
+
+####Prepare project fields
+
+You need to choose what type of data you want transcribed from the images, i.e. which fields should be assigned to the project. Examples of fields are:
+
+1.	Verbatim locality
+2.	Locality
+3.	Date collected
+4.	Collector
+5.	Determiner
+
+The fields in the platform are very customisable, and thus it will be easy to add or edit fields to suit the needs of your specific project.
+
+If you want users to choose between specific values for a specific field (e.g. a list of localities or names), please prepare a list in advance.
+
+
+####Prepare project metadata
+
+The project will be represented on the platform by:
+
+1.	A title
+2.	An abstract
+3.	A description
+4.	A cover image
+
+The abstract is a short description of the project that will be displayed beneath the title and next to the cover image. The description is a longer description of the project that can be accessed on the platform by clicking “Read more”. The title, abstract and description should be provided in both English and Danish.
+
+
+
