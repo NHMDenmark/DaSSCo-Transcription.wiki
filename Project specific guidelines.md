@@ -6,7 +6,18 @@ Below is a list of transcription guidelines specific to this project. The guidel
 
 
 #### Multiple specimen objects (MSO):
-If there are multiple specimens on the pin, they might have separate collecting event information. However, NHMD numbers are assigned pr pin during the imaging workflow, and it is currently not possible to add more than one collecting event pr NHMD number. For this reason, we are going to remove the MSO specimens from the project. Until we have done this, please skip them during a transcription session.
+If there are multiple specimens on the pin, they might have separate collecting event information. However, NHMD numbers are assigned pr pin during the imaging workflow, and it is currently not possible to add more than one collecting event pr NHMD number. 
+
+Until now you have been skipping them because we were going to remove them from the project. We have actually decided against removing them and have instead come up with a solution for how to transcribe them.
+ 
+You should do the following:
+
+1. Write ALL the localities in the verbatim locality field. Put them on separate lines in the field (use Enter for linebreaks)
+1. Write ALL the dates in the verbatim date field. Put them on separate lines
+1. Pick ONE of the localities and put it in the locality field
+1. Put the corresponding date to that locality in the start date field
+ 
+If you are having trouble figuring out which locality belong with which date, just do the best you can.
 
 #### Updates to the locality list:
 For the locality value, the user is asked to choose the value from a pre-prepared and very extensive locality list. Updates are still being made to the list, primarily in cases where an alias is found to be missing. If you see duplicate localities on the list where one has an alias and the other does not, please choose the one with the alias since it is likely to be an updated version of the same locality. And if they both have aliases but one has more, please choose the one with the most aliases.
