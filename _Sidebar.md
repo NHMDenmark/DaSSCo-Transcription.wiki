@@ -14,4 +14,5 @@
 			+ [Updates to the locality list](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#updates-to-the-locality-list)
 			+ [Non-localities](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#non-localities)
 			+ [Tricky tiny labels](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#tricky-tiny-labels)
-			+ [Century missing, 1800 or 1900](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#century-missing-1800-or-1900)
+			+ [Century missing, 1800 or 1900](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#century-missing-1800-or-1900)	
++	Contact 
