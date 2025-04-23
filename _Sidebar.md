@@ -2,6 +2,10 @@
 
 * [[Home]]
 * [Preparing data for transcription projects](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects)
+	* [Prepare images](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-images)
+	* [Prepare project file with imageURLs](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-file-with-imageurls)
+	* [Prepare project fields](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-fields)
+	* [Prepare project metadata	](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-metadata)
 * Projects
 	+ The Danish Dung Beetle Fauna
 		+  [About the project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/About-the-project)
