@@ -34,4 +34,9 @@ Some of the specimens are missing actual collecting event labels and instead onl
 Some of the labels do not specify which century the specimen was collected, and the year of the collecting event is only represented by the last two digits in the year, e.g. "22", "72" etc. In cases where the century is not specified, it is most likely that the century is 1800. After 1900, it was more common for collectors to write the year in full. However, it does happen that the century is 1900 even though it is not specified. As a rule of thumb, if the year is between ca. 65 and 99, the century is probably 1800, and if it is between 00 and ca. 65, the century is probably 1900. You can also try to base it on how old the specimen looks but that can be difficult to assess. If you are unsure, just pick one or the other. It can always be changed at a later stage either before or after transfer to Specify.
 
 
+#### Collecting date is an interval:
 
+If the collecting date is not a single date but instead a date interval, please follow this guideline:
+
+1. Write the date interval verbatim in the Verbatim date field
+1. Write the earliest date in the Start date field
