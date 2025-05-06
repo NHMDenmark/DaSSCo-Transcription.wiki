@@ -15,4 +15,5 @@
 			+ [Non-localities](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#non-localities)
 			+ [Tricky tiny labels](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#tricky-tiny-labels)
 			+ [Century missing, 1800 or 1900](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#century-missing-1800-or-1900)	
+			+ [Collecting date is an interval](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#collecting-date-is-an-interval)
 +	[Contact](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Contact) 
