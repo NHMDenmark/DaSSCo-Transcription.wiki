@@ -18,5 +18,6 @@
 			+ [Collecting date is an interval](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#collecting-date-is-an-interval)
 + Admin guides
 	+ How to create a new transcription project 
-	+ How to add a new language	
+	+ How to add a new language
+	+ How to add a new user	
 +	[Contact](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Contact) 
