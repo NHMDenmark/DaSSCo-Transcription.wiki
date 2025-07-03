@@ -8,7 +8,7 @@ If you have an admin user and want to create a new transcription project on the 
 
 <br>
 
-##### First step: Add a new project to the list of projects
+#### First step: Add a new project to the list of projects
 
 1. Go to the Projects overview page by clicking on "Projects" in the top bar menu or in the "Admin" drop-down menu.
 
@@ -24,7 +24,7 @@ Note: The project metadata can be added or updated at a later stage as well. Go 
 
 <br>
 
-##### Second step: Add the specimen and image data to the project
+#### Second step: Add the specimen and image data to the project
 
 1. Find your new project on the list. In the top right corner next to your project, there are some small icons. Click on the second one from the left ("Import data").
 
@@ -38,7 +38,7 @@ Note: The project metadata can be added or updated at a later stage as well. Go 
 
 <br>
 
-##### Third step: Choose which fields to be used for the project
+#### Third step: Choose which fields to be used for the project
 
 1. On the Projects overview page, click on the fourth icon from the left in the top right corner next to your project (Configure fields).
 
@@ -50,7 +50,7 @@ If you need a field that is not available, you can create it. Go to "How to add 
 
 <br>
 
-##### Fourth step: Make the project visible to users
+#### Fourth step: Make the project visible to users
 
 1. On the Projects overview page, find your project on the list and click on the first icon in the top right corner next to your project ("edit project metadata").
 
