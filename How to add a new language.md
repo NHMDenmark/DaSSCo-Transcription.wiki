@@ -1,4 +1,10 @@
-Guide to add a new language:
+<br>
+
+If you have an admin user and want to add a new language to the platform, follow the guide below. 
+
+<br>
+
+### Guide: Adding a new language
 
 1. Under the Admin drop-down menu, click on "Languages".
 

@@ -1,4 +1,10 @@
-#### Guide to add a new user:
+<br>
+
+If you have an admin user and want to add a new user to the platform, follow the guide below. 
+
+<br>
+
+### Guide: Adding a new user
 
 1. In the Admin drop-down menu, click "Users".
 
@@ -14,6 +20,7 @@
 
 1. Once the new user has created a password, they can log in to the platform and start transcribing.
 
+<br>
 
 #### User Categories:
 
@@ -32,6 +39,7 @@ The lowest user level is Basic, the highest is Expert. All Admin users are in th
 
 You should consider the experience level of a new user when you choose which user level they should start at. Unless they are already familiar with how the platform works, we recommend starting all new users at the Basic user level.
 
+<br>
 
 #### Script to send to new users for creating password:
 
