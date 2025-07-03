@@ -17,7 +17,14 @@
 			+ [Century missing, 1800 or 1900](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#century-missing-1800-or-1900)	
 			+ [Collecting date is an interval](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#collecting-date-is-an-interval)
 + Admin guides
-	+ How to add a new transcription project 
-	+ How to add a new language
-	+ How to add a new user	
+	+ [How to add a new transcription project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project)
+		+ First step: Add a new project to the list of projects
+		+ Second step: Add the specimen and image data to the project
+		+ Third step: Choose which fields to be used for the project
+		+ Fourth step: Make the project visible to users
+	+ [How to add a new user	](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user)
+		+ [Guide: Adding a new user](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#guide-adding-a-new-user)
+		+ [User Categories](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#user-categories)
+		+ [Script to send to new users for creating password](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#script-to-send-to-new-users-for-creating-password) 	
+	+ [How to add a new language](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-language)
 +	[Contact](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Contact) 
