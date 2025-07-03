@@ -18,10 +18,10 @@
 			+ [Collecting date is an interval](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#collecting-date-is-an-interval)
 + Admin guides
 	+ [How to add a new transcription project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project)
-		+ First step: Add a new project to the list of projects
-		+ Second step: Add the specimen and image data to the project
-		+ Third step: Choose which fields to be used for the project
-		+ Fourth step: Make the project visible to users
+		+ [First step: Add a new project to the list of projects](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#first-step-add-a-new-project-to-the-list-of-projects)
+		+ [Second step: Add the specimen and image data to the project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#second-step-add-the-specimen-and-image-data-to-the-project)
+		+ [Third step: Choose which fields to be used for the project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#third-step-choose-which-fields-to-be-used-for-the-project)
+		+ [Fourth step: Make the project visible to users](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#fourth-step-make-the-project-visible-to-users)
 	+ [How to add a new user	](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user)
 		+ [Guide: Adding a new user](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#guide-adding-a-new-user)
 		+ [User Categories](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#user-categories)
