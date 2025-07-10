@@ -24,12 +24,12 @@
 		+ [Fourth step: Make the project visible to users](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#fourth-step-make-the-project-visible-to-users)
 	+ Transcription form fields
 		+ [Field types available on the platform](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Field-types-available-on-the-platform)
-		+ How to add a text field
-		+ How to add a date field
-		+ How to add a textarea field
-		+ How to add a select field
-		+ How to add a radio field
-		+ How to add a checkbox field 	 
+		+ [How to add a text field](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-text-field)
+		+ [How to add a date field](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-date-field)
+		+ [How to add a textarea field](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-textarea-field)
+		+ [How to add a select field](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-select-field)
+		+ [How to add a radio field](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-radio-field)
+		+ [How to add a checkbox field](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-checkbox-field) 	 
 	+ [How to add a new user	](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user)
 		+ [Guide: Adding a new user](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#guide-adding-a-new-user)
 		+ [User Categories](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#user-categories)
