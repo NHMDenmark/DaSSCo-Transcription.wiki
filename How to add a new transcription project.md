@@ -18,7 +18,7 @@ If you have an admin user and want to create a new transcription project on the 
 
 1. Add the metadata for the project; cover image, title, abstract, and description. Title, abstract, and description can be added in the languages available on the platform. The metadata will be displayed on the platform.
 
-1. Click "submit".
+1. Click "Submit".
 
 Note: The project metadata can be added or updated at a later stage as well. Go the Projects overview page and click on the first of the small icons in the top right corner next to the project ("edit project metadata").
 
@@ -46,7 +46,7 @@ Note: The project metadata can be added or updated at a later stage as well. Go 
 
 1. Click "Submit".
 
-If you need a field that is not available, you can create it. Go to "How to add a new field" for a guide.
+If you need a field that is not available, you can create it. Go to "Field types available on the platform" for a list of the different field types. Once you have decided on a specific type of field, go to one of the type-specific guides on how to add it listed in the sidebar.
 
 <br>
 
@@ -56,6 +56,6 @@ If you need a field that is not available, you can create it. Go to "How to add 
 
 1. Activate the toggle next to "Visible to users" in the top left corner of the Project metadata page.
 
-1. Click "submit".
+1. Click "Submit".
 
 Your project is now visible on the platform to users of the minimum user level you chose (and higher), and they can participate in the project.

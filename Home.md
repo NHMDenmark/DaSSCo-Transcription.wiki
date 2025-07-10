@@ -1,4 +1,4 @@
-# Welcome to the DaSSCo Transcription wiki!
+# Welcome to the DaSSCo Transcription Wiki!
 
 ### About DaSSCo
 
@@ -9,7 +9,7 @@ DaSSCo is a collaboration between the Natural History Museum of Denmark, the Sci
 For more information, visit [dassco.dk](https://dassco.dk).
 
 
-### The DaSSCo Transcription platform
+### The DaSSCo Transcription Platform
 
 The DaSSCo team is developing and testing a transcription platform in collaboration with external consultant Joaquim Santos. The platform is designed to support the digitisation of specimen labels by enabling users to transcribe data directly from label images.
 

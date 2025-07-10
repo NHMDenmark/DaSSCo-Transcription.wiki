@@ -1,4 +1,4 @@
-**Content of the wiki**
+**Content of the Wiki**
 
 * [[Home]]
 * [Preparing data for transcription projects](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects)
@@ -22,6 +22,14 @@
 		+ [Second step: Add the specimen and image data to the project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#second-step-add-the-specimen-and-image-data-to-the-project)
 		+ [Third step: Choose which fields to be used for the project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#third-step-choose-which-fields-to-be-used-for-the-project)
 		+ [Fourth step: Make the project visible to users](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#fourth-step-make-the-project-visible-to-users)
+	+ Transcription form fields
+		+ Field types available on the platform
+		+ How to add a text field
+		+ How to add a date field
+		+ How to add a textarea field
+		+ How to add a select field
+		+ How to add a radio field
+		+ How to add a checkbox field 	 
 	+ [How to add a new user	](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user)
 		+ [Guide: Adding a new user](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#guide-adding-a-new-user)
 		+ [User Categories](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#user-categories)
