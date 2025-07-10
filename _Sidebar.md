@@ -23,7 +23,7 @@
 		+ [Third step: Choose which fields to be used for the project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#third-step-choose-which-fields-to-be-used-for-the-project)
 		+ [Fourth step: Make the project visible to users](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#fourth-step-make-the-project-visible-to-users)
 	+ Transcription form fields
-		+ Field types available on the platform
+		+ [Field types available on the platform](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Field-types-available-on-the-platform)
 		+ How to add a text field
 		+ How to add a date field
 		+ How to add a textarea field
