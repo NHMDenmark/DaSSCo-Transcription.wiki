@@ -22,7 +22,7 @@
 
 1. Click "Question" and add a leading question for the field, e.g. "What is the locality?". Add this for all the available languages.
 
-1. Click "Text" and add an appropriate text for the field. The text will be available by clicking a drop-down arrow on the transcription form, and it will be displayed below the question. A text could include instructions such as "Please identify the label in the image on the left and transcribe the locality information verbatim in the field below. If no locality information is available on the label, choose "No information"". Add this for all the available languages.
+1. Click "Text" and add an appropriate text for the field. The text will be available by clicking a drop-down arrow on the transcription form, and it will be displayed below the question. A text could include instructions such as "Please identify the label in the image on the left and transcribe the locality information verbatim in the field below. If no locality information is available on the label, choose "No information".". Add this for all the available languages.
 
 1. Click "Helper" and add a helper text for the field. The helper text could include a definition or explanation of what kind of information this field covers, including specific examples to make this clear to users. The helper text is available as a pop-up box when clicking the "?" icon next to the field name on the transcription form. Add this for all the available languages.
 
