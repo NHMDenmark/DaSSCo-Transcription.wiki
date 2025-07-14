@@ -4,7 +4,7 @@ This page provides a general overview of how a transcription project is set up o
 
 #### Starting a new project
 
-All new projects start with a person requesting to have a project added to the platform to aid them in their digitisation efforts. This person becomes the project owner and they are responsible for preparing the project data. See the guide [Preparing data for transcription projects](#) for detailed instructions.
+All new projects start with a person requesting to have a project added to the platform to aid them in their digitisation efforts. This person becomes the project owner, and they are responsible for preparing the project data. See the guide [Preparing data for transcription projects](#) for detailed instructions.
 
 Once the project data is ready, it is sent to the platform administrator, who then adds the project to the platform. See the guide [How to add a new transcription project](#).
 
@@ -26,7 +26,7 @@ The platform supports a wide range of field types and offers high flexibility fo
 
 #### Adding Users
 
-If the project owner wants specific people to participate in the project, they can request that new users be added to the platform. See the [guide to adding users](#), including information about different user roles and permissions.
+If the project owner wants specific people to participate in the project, they can request that new users be added to the platform. See the [guide to adding users](#), including information about the different user categories.
 
 <br>
 
