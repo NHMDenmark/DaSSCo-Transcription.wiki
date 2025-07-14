@@ -18,7 +18,7 @@
 		+ [Prepare project fields](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-fields)
 		+ [Prepare project metadata	](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-metadata)
 + **Guides for administrators**
-	+ How the platform works 
+	+ How the transcription platform works 
 	+ [How to add a new transcription project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project)
 		+ [First step: Add a new project to the list of projects](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#first-step-add-a-new-project-to-the-list-of-projects)
 		+ [Second step: Add the specimen and image data to the project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#second-step-add-the-specimen-and-image-data-to-the-project)
