@@ -1,4 +1,4 @@
-This page provides a general overview of how a digitisation project is set up and run on the transcription platform. It ties together the more detailed guides found throughout this wiki and explains how the various parts of the platform fit together.
+This page provides a general overview of how a transcription project is set up on the platform. It ties together the more detailed guides found throughout this wiki and explains how the various parts of the platform fit together.
 
 <br>
 
