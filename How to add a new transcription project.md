@@ -20,7 +20,7 @@ If you have an admin user and want to create a new transcription project on the 
 
 1. Click "Submit".
 
-Note: The project metadata can be added or updated at a later stage as well. Go the Projects overview page and click on the first of the small icons in the top right corner next to the project ("edit project metadata").
+Note: The project metadata can be added or updated at a later stage as well. Go the Projects overview page and click on the first of the small icons in the top right corner next to the project ("Edit project metadata"). Project metadata should be prepared and provided by the project owner.
 
 <br>
 
@@ -52,7 +52,7 @@ If you need a field that is not available, you can create it. Go to "Field types
 
 #### Fourth step: Make the project visible to users
 
-1. On the Projects overview page, find your project on the list and click on the first icon in the top right corner next to your project ("edit project metadata").
+1. On the Projects overview page, find your project on the list and click on the first icon in the top right corner next to your project ("Edit project metadata").
 
 1. Activate the toggle next to "Visible to users" in the top left corner of the Project metadata page.
 

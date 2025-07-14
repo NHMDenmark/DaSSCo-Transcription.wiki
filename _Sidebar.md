@@ -1,12 +1,7 @@
 **Content of the Wiki**
 
-* [[Home]]
-* [Preparing data for transcription projects](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects)
-	* [Prepare images](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-images)
-	* [Prepare project file with imageURLs](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-file-with-imageurls)
-	* [Prepare project fields](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-fields)
-	* [Prepare project metadata	](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-metadata)
-* Projects
++ [[Home]]
++ **Platform projects**
 	+ The Danish Dung Beetle Fauna
 		+  [About the project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/About-the-project)
 		+ 	[Project specific guidelines](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines)
@@ -16,7 +11,14 @@
 			+ [Tricky tiny labels](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#tricky-tiny-labels)
 			+ [Century missing, 1800 or 1900](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#century-missing-1800-or-1900)	
 			+ [Collecting date is an interval](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#collecting-date-is-an-interval)
-+ Admin guides
++ **Guides for project owners**
+	+ [Preparing data for transcription projects](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects)
+		+ [Prepare images](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-images)
+		+ [Prepare project file with imageURLs](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-file-with-imageurls)
+		+ [Prepare project fields](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-fields)
+		+ [Prepare project metadata	](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-metadata)
++ **Guides for administrators**
+	+ How the platform works 
 	+ [How to add a new transcription project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project)
 		+ [First step: Add a new project to the list of projects](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#first-step-add-a-new-project-to-the-list-of-projects)
 		+ [Second step: Add the specimen and image data to the project](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-transcription-project#second-step-add-the-specimen-and-image-data-to-the-project)
@@ -35,4 +37,5 @@
 		+ [User Categories](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#user-categories)
 		+ [Script to send to new users for creating password](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#script-to-send-to-new-users-for-creating-password) 	
 	+ [How to add a new language](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-language)
+	+ How to add and edit platform texts
 +	[Contact](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Contact) 
