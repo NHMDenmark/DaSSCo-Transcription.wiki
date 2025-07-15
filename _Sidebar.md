@@ -1,8 +1,6 @@
 **Content of the Wiki**
 
-+ [[**Home**]]
-
-<br>
++ [[Home]]
 
 + **Platform projects**
 	+ The Danish Dung Beetle Fauna
@@ -15,16 +13,12 @@
 			+ [Century missing, 1800 or 1900](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#century-missing-1800-or-1900)	
 			+ [Collecting date is an interval](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Project-specific-guidelines#collecting-date-is-an-interval)
 
-<br>
-
 + **Guides for project owners**
 	+ [Preparing data for transcription projects](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects)
 		+ [Prepare images](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-images)
 		+ [Prepare project file with imageURLs](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-file-with-imageurls)
 		+ [Prepare project fields](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-fields)
 		+ [Prepare project metadata	](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-metadata)
-
-<br>
 
 + **Guides for administrators**
 	+ [How the transcription platform works](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-the-transcription-platform-works) 
@@ -47,7 +41,5 @@
 		+ [Script to send to new users for creating password](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#script-to-send-to-new-users-for-creating-password) 	
 	+ [How to add a new language](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-language)
 	+ How to add and edit platform texts
-
-<br>
 
 +	[**Contact**](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Contact) 
