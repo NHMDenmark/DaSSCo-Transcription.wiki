@@ -8,6 +8,7 @@ DaSSCo is a collaboration between the Natural History Museum of Denmark, the Sci
 
 For more information, visit [dassco.dk](https://dassco.dk).
 
+<br>
 
 ### The DaSSCo Transcription Platform
 

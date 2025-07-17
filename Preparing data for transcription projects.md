@@ -4,7 +4,7 @@ If you want to use the transcription platform for one of your digitisation proje
 If you have any questions, please contact transcription@dassco.dk.
 <br>
 <br>
-### Protocol for transcription projects: 
+### Protocol for preparing project data: 
 
 <br>
 
