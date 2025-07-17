@@ -40,6 +40,6 @@
 		+ [User Categories](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#user-categories)
 		+ [Script to send to new users for creating password](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#script-to-send-to-new-users-for-creating-password) 	
 	+ [How to add a new language](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-language)
-	+ How to add and edit platform texts
+	+ [How to add and edit platform texts](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-and-edit-platform-texts)
 
 +	[**Contact**](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Contact) 
