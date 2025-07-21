@@ -14,7 +14,7 @@ Images of specimens/specimen labels should be of high enough quality so that the
 
 Images might need to be downsampled. If they are too big, the load speed on the platform becomes slow.
 
-Images should be accessible through an URL. This is currently achieved by importing them to the Specify Web Asset Server.
+Images should be accessible through an URL. This is currently achieved by importing them to the Specify Web Asset Server. If the images for the project are not already available through the Specify Web Asset Server, contact the Specify team for assistance at specify@snm.ku.dk.
 
 <br>
 
@@ -26,6 +26,8 @@ You need to prepare a project file for the platform with the imageURLs for all t
 
 	![](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/example_project_file_empty.png?raw=true)
 	
+	<br>
+	
 1.	Do a query in Specify with Collection Object as base table:<br> 
  	a.	Query for Catalog Number and CollectionObjectAttachments - Attachment - (formatted).<br> 
 	b.	Click “Choose formatter” and choose "Attachment_mediaURL".<br>
@@ -35,10 +37,14 @@ You need to prepare a project file for the platform with the imageURLs for all t
 	![](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/example_Specify_query.png?raw=true)
 
 	![](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/example_query_result.png?raw=true)
+	
+	<br>
 
 1.	Copy-paste the catalog numbers and the imageURLs from the Specify query export file to the spreadsheet with the two columns. Catalog numbers should be copied to the "specimen_id" column and the imageURLs should be copied to the "images" column.
 
 	![](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/example_project_file.png?raw=true)
+	
+	<br>
 
 1.	The platform only accepts project files as csv files so save the spreadsheet as a csv.
 
