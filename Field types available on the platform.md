@@ -52,7 +52,7 @@ Checkboxes allow users to select one or more options from a list. They are usefu
 
 <img src="https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/fieldtype_checkbox.png?raw=true" width=50%/>
 
-
+<br>
 <br>
 
 If you are unsure which field type to use for a particular piece of label information, consider how structured the expected answers are, how long the input might be, and whether more than one answer might be valid. Feel free to contact the platform team for guidance on form design.
