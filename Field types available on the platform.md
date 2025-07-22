@@ -24,7 +24,6 @@ The textarea field is used for longer, multi-line text entries. It is useful for
 
 <img src="https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/fieldtype_textarea.png?raw=true" width=50%/>
 
-
 <br>
 
 #### Select
@@ -42,7 +41,6 @@ The select field presents users with a list of predefined options from which the
 Radio buttons are used when users need to choose exactly one option from a short list. They are best for mutually exclusive choices like "Yes" or "No", "Male" or "Female", or selecting a confidence level. Only one answer can be selected at a time.
 
 <img src="https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/fieldtype_radio.png?raw=true" width=50%/>
-
 
 <br>
 
