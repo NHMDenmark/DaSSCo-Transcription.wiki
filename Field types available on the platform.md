@@ -6,30 +6,50 @@ See below for descriptions of the different field types available on the platfor
 
 A text field is used for short, single-line entries. This is the most common field type for transcribing information like scientific names, collector names, catalog numbers, or short locality names. It is best used when the expected input is a simple word or phrase without the need for multiple lines.
 
+![Text](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/fieldtype_text.png?raw=true)
+
+<br>
 
 #### Date
 
 The date field is a field that only accepts dates in the format YYYY-MM-DD. It is ideal for transcription of collection dates or identification dates, as it standardises the date format and helps prevent errors. It only supports a single date so it is not suitable for date ranges or uncertain dates.
 
+![Date](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/fieldtype_date.png?raw=true)
+
+<br>
 
 #### Textarea
 
 The textarea field is used for longer, multi-line text entries. It is useful for transcribing free-form notes, longer locality descriptions, or any label that contains a paragraph-style text block. Because it supports multiple lines, it gives users more space to type longer entries comfortably, though it does not support formatting.
 
+![Textarea](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/fieldtype_textarea.png?raw=true)
+
+<br>
 
 #### Select
 
 The select field presents users with a list of predefined options from which they can choose one (a drop-down list). It is useful for fields with a limited set of known values, such as country names or habitat types. This helps standardise responses and reduces spelling or formatting inconsistencies.
 
+![Select](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/fieldtype_select.png?raw=true)
+
+![Select list](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/fieldtype_select2.png?raw=true)
+
+<br>
 
 #### Radio
 
 Radio buttons are used when users need to choose exactly one option from a short list. They are best for mutually exclusive choices like "Yes" or "No", "Male" or "Female", or selecting a confidence level. Only one answer can be selected at a time.
 
+![Radio](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/fieldtype_radio.png?raw=true)
+
+<br>
 
 #### Checkboxes
 
 Checkboxes allow users to select one or more options from a list. They are useful when a label might contain multiple applicable values, such as associated taxa, specimen preparations (e.g., pinned, in alcohol), or multiple label languages. Users can tick as many boxes as apply.
+
+![Checkbox](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/fieldtype_checkbox.png?raw=true)
+
 
 <br>
 
