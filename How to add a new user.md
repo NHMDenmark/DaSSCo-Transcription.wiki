@@ -10,9 +10,25 @@ If you have an admin user and want to add a new user to the platform, follow the
 
 1. Click the plus sign in the top right corner.
 
+	![Add user](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_user.png?raw=true)
+	
+	<br>
+
 1. Add the Name and e-mail account of the new user. The Name will act as the username on the platform.
 
+	![User name](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_user_name.png?raw=true)
+	
+	<br>
+	
+	![User e-mail](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_user_e-mail.png?raw=true)
+	
+	<br>
+
 1. Under Role choose which user level they should start at (see the different user levels below).
+
+	![User role](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_user_role.png?raw=true)
+	
+	<br>
 
 1. Click "Submit".
 
