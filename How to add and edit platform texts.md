@@ -8,11 +8,25 @@ When a language is added, all platform interface texts for that language must be
 
 1. Click on the speech bobble icon next to the language you want to edit ("Edit all dialogs for this language").
 
+	![Edit language](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/edit_texts.png?raw=true)
+	
+	<br>
+
 1. Find the text you want to edit under "Master language value".
+
+	![Language master](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/edit_texts_master.png?raw=true)
+	
+	<br>
 
 1. Add the translated text to the text box under "Language value".
 
+	![Language translated](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/edit_texts_translation.png?raw=true)
+	
+	<br>
+
 Additions and edits are automatically saved when focus is removed from the text box. This is illustrated by the box turning green.
+
+![Language saved](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/edit_texts_saved.png?raw=true)
 
 <br>
 
@@ -35,6 +49,14 @@ When adding/editing texts through the "Edit Field" box, you will have easy acces
 
 1. Find the field you want to make edits for, and click on the pencil icon on the right side.
 
-1. Make your edits to the field texts.
+	![Edit texts fields](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/edit_texts_fields.png?raw=true)
+	
+	<br>
+
+1. Make your edits to the field texts in all available languages.
+
+	![Edit texts fields languages](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/edit_texts_fields_languages.png?raw=true)
+	
+	<br>
 
 1. Click "Submit".
