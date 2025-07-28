@@ -1,9 +1,3 @@
-<br>
-
-If you have an admin user and want to create a new transcription project on the platform, follow the guide below. 
-
-<br>
-
 ### Guide: Adding a new project
 
 <br>

@@ -1,9 +1,3 @@
-<br>
-
-If you have an admin user and want to add a new user to the platform, follow the guide below. 
-
-<br>
-
 ### Guide: Adding a new user
 
 1. In the Admin drop-down menu, click "Users".

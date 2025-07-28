@@ -12,7 +12,7 @@ The text field type has a specific feature that none of the other fields have; i
 
 ### Guide: Adding a new text field
 
-1. 	Under the Admin drop-down menu, click on "Fields".
+1.	Under the Admin drop-down menu, click on "Fields".
 
 1. 	Click the plus sign in the top right corner.
 
