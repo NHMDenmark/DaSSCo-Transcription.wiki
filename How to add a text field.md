@@ -4,6 +4,10 @@ The text field type has a specific feature that none of the other fields have; i
 - Users will add the different elements to each respective subfield, e.g. day to the day subfield etc.
 - The value will be saved as *one value* in the database, i.e. the different elements will be combined with a separator of your choosing.
 
+	Example:
+	
+	<img src="https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/text_field_exploded.png?raw=true" width=50%/>
+
 <br>
 
 ### Guide: Adding a new text field
