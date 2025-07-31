@@ -26,7 +26,7 @@
 
 1. Click "Submit".
 
-1. Send an e-mail with a link to the platform to the new user and guide them to create a password through "Forgot my password" (see script below).
+1. Send an e-mail with a link to the platform to the new user and guide them to create a password through "Forgot Your Password?" (see script below).
 
 1. Once the new user has created a password, they can log in to the platform and start transcribing.
 
