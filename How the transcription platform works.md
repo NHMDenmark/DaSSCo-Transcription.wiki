@@ -61,3 +61,12 @@ Transcribed values are automatically validated using a point-based system:
 - Points are awarded **per field** within each submission
 
 Users gain experience levels based on the number of their validated submissions. As they contribute more validated transcriptions, they are automatically promoted to higher levels. Higher-level users contribute more points per field, meaning their submissions have a greater impact on validation. This reflects their growing experience on the platform and helps ensure that data is validated more efficiently and reliably.
+
+<br>
+
+#### Exporting validated values
+
+Administrators can export the validated values from the platform in either CSV or JSON format. 
+
+Go to this page for more information: [Exporting validated values](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Exporting-validated-values)
+
