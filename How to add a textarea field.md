@@ -19,7 +19,7 @@
 
 1. Select if you want the value entered in the field to be autocompleted or not from the "Autocomplete" drop-down menu. The "Autocomplete" feature will try to match new user entries with previously submitted values, presenting these values to the user in a drop-down list. This feature is suitable for fields where you expect repeated values across specimens within the same project.
 
-	<img src="https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_field_autocomplete.png?raw=true" width=50%/>
+	<img src="https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_field_textarea_autocomplete.png?raw=true" width=50%/>
 	<br><br>
 
 1. Select if you want the field to be required or not from the "Required" drop-down menu. Required fields are marked on the transcription form by a "*" next to the name of the field. All required fields need to be filled out in order for the user to submit.
