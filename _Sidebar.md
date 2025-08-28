@@ -41,6 +41,6 @@
 		+ [Script to send to new users for creating password](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-user#script-to-send-to-new-users-for-creating-password) 	
 	+ [How to add a new language](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-a-new-language)
 	+ [How to add and edit platform texts](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-add-and-edit-platform-texts)
-	+ [How to export validated values](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Exporting-validated-values)
+	+ [How to export validated values](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-export-validated-values)
 
 +	[**Contact**](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Contact) 

@@ -68,5 +68,5 @@ Users gain experience levels based on the number of their validated submissions.
 
 Administrators can export the validated values from the platform in either CSV or JSON format. 
 
-Go to this page for more information: [Exporting validated values](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Exporting-validated-values)
+Go to this page for more information: [How to export validated values](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-to-export-validated-values)
 
