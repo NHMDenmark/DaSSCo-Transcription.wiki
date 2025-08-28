@@ -10,17 +10,17 @@
 
 1. Add the Name and e-mail account of the new user. The Name will act as the username on the platform.
 
-	![User name](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_user_name.png?raw=true)
+	<img src="https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_user_name.png?raw=true" width=50%/>
 	
 	<br>
 	
-	![User e-mail](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_user_e-mail.png?raw=true)
+	<img src="https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_user_e-mail.png?raw=true" width=50%/>
 	
 	<br>
 
 1. Under Role choose which user level they should start at (see the different user levels below).
 
-	![User role](https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_user_role.png?raw=true)
+	<img src="https://github.com/NHMDenmark/DaSSCo-Transcription/blob/main/Wiki_images/add_user_role.png?raw=true" width=50%/>
 	
 	<br>
 
