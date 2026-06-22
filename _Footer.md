@@ -1,1 +1,1 @@
-If you already have a user, go to [DaSSCo Transcription platform](https://transcription.bhsi.xyz) to start transcribing
+If you already have a user, go to [DaSSCo Transcription platform](https://biovault.dassco.dk/transcription) to start transcribing
