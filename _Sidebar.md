@@ -15,10 +15,10 @@
 
 + **Guides for project owners**
     + [Preparing data for transcription projects](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects)         
-    + [Prepare images](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-images)
-    + [Prepare project file with imageURLs](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-file-with-imageurls)
+      + [Prepare images](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-images)
+      + [Prepare project file with imageURLs](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-file-with-imageurls)
+      + [Prepare picklists](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-picklist)
     + [Prepare project fields](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-fields)
-    + [Prepare picklists](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-picklist)
     + [Prepare project metadata](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-metadata)
 
 + **Guides for administrators**
