@@ -50,6 +50,10 @@ You need to prepare a project file for the platform with the imageURLs for all t
 
 <br>
 
+#### Prepare Picklists
+For certain fields it is wise to prepare a picklist, as you set up your project. Examples of this could be a list of localities, determiners or collectors. Some of these might be fully or partially obtained from Specify using a query. A picklist ensures that users will submit similar values, increasing validation and decreasing duplicate values in Specify, e.g. the same collector validated as L. Vilhelmsen and Lars Vilhelmsen. For Locality a picklist is essential, as the field contains exploded values, e.g. One locality will point to a specific value for the locality name, faunal district and latitude and longitude etc. Without a picklist, these values will have to be manually typed, but this is not possible, as it is often not information that can be deduced from the label. Therefore, without a picklist, we can only transcribe verbatim locality.
+<br>
+
 #### Prepare project fields
 
 You need to choose what type of data you want transcribed from the images, i.e. which fields should be assigned to the project. Examples of fields are:
@@ -66,8 +70,6 @@ If you want users to choose between specific values for a specific field (e.g. a
 
 <br>
 
-#### Prepare Picklists
-For certain fields it is wise to prepare a picklist, as you set up your project. Examples of this could be a list of localities, determiners or collectors. Some of these might be fully or partially obtained from Specify using a query. A picklist ensures that users will submit similar values, increasing validation and decreasing duplicate values in Specify, e.g. the same collector validated as L. Vilhelmsen and Lars Vilhelmsen. For Locality a picklist is essential, as the field contains exploded values, e.g. One locality will point to a specific value for the locality name, faunal district and latitude and longitude etc. Without a picklist, these values will have to be manually typed, but this is not possible, as it is often not information that can be deduced from the label. Therefore, without a picklist, we can only transcribe verbatim locality.
 
 #### Prepare project metadata
 
