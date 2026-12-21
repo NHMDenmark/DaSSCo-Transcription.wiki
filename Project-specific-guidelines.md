@@ -24,7 +24,7 @@ If you are having trouble figuring out which locality belong with which date, ju
 For the locality value, the user is asked to choose the value from a pre-prepared and very extensive locality list. Updates are still being made to the list, primarily in cases where an alias is found to be missing. If you see duplicate localities on the list where one has an alias and the other does not, please choose the one with the alias since it is likely to be an updated version of the same locality. And if they both have aliases but one has more, please choose the one with the most aliases.
 <br><br>
 
-### Individual localities
+#### Individual localities
 Be aware that you can type in a new locality in the locality field, however this will only be visible for you to select going forward. This means that it will be difficult to validate, as other users will not be able to select the same value.
 <br><br>
 
