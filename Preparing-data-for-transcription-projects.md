@@ -64,9 +64,8 @@ You need to choose what type of data you want transcribed from the images, i.e. 
 4.	Collector
 5.	Determiner
 
-The fields in the platform are very customisable, and thus it will be easy to add or edit fields to suit the needs of your specific project.
+The fields in the platform are very customisable, and thus it will be easy to add or edit fields to suit the needs of your specific project, e.g. selection lists, checkboxes, radio buttons etc. You can also add pre-prepared lists of data (picklists) and add checkboxes to allow for certain tags ('indecipherable', 'no information', 'have doubts'). After creating a field it is necessary to map the field to the correct field in Specify and some fields will have a associated field that will need a pre-filled value. This can be access in the fields list under the mapping for each field.
 
-If you want users to choose between specific values for a specific field (e.g. a list of localities or names), please prepare a list in advance.
 
 <br>
 
