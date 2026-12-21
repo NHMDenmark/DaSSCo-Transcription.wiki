@@ -83,5 +83,5 @@ The project will be represented on the platform by:
 The abstract is a short description of the project that will be displayed beneath the title and next to the cover image. The description is a longer description of the project that can be accessed on the platform by clicking “Read more”. The title, abstract and description should be provided in both English and Danish.
 <br>
 
-#### NB
+#### Important
 While a project is ongoing it is important that the collection, which the project is pointing to, isn't updated or edited in Specify, as this could mean that the newest updates will be lost after synching with the Transcription Platform.
