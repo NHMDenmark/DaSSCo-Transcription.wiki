@@ -20,7 +20,7 @@
       + [Prepare picklists](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-picklist)
     + [Prepare project fields](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-fields)
     + [Prepare project metadata](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#prepare-project-metadata)
-    + [Important]
+    + [Important](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/Preparing-data-for-transcription-projects#important)
 
 + **Guides for administrators**
 	+ [How the transcription platform works](https://github.com/NHMDenmark/DaSSCo-Transcription/wiki/How-the-transcription-platform-works) 
